@@ -1,4 +1,4 @@
-# Estudios de vivienda: Portugal (3624 estudios abiertos de Aptología)
+# Estudios de vivienda: Portugal (3625 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-portugal-70424/
 
@@ -1085,6 +1085,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Braga (Portugal) vs Strasbourg (Francia): Braga (Portugal) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-braga-pt-vs-strasbourg-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-braga-pt-vs-strasbourg-fr> |
 | [Venta en Braga (Portugal) vs Valdivia (Chile): Braga (Portugal) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-braga-pt-vs-valdivia-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-braga-pt-vs-valdivia-cl> |
 | [Venta en Braga (Portugal) vs Valencia (España): Braga (Portugal) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-braga-pt-vs-valencia-es.html) | <https://www.aptologia.com/estudios/comparar-venta-braga-pt-vs-valencia-es> |
+| [Venta en Braga (Portugal) vs Vannes (Francia): Braga (Portugal) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-braga-pt-vs-vannes-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-braga-pt-vs-vannes-fr> |
 | [Venta en Braga (Portugal) vs Varginha (Brasil): Braga (Portugal) es 6,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-braga-pt-vs-varginha-br.html) | <https://www.aptologia.com/estudios/comparar-venta-braga-pt-vs-varginha-br> |
 | [Venta en Braga (Portugal) vs Vernon (Canadá): Vernon (Canadá) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-braga-pt-vs-vernon-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-braga-pt-vs-vernon-ca> |
 | [Venta en Braga (Portugal) vs Vieira do Minho (Portugal): Braga (Portugal) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-braga-vs-vieira-do-minho.html) | <https://www.aptologia.com/estudios/comparar-venta-braga-vs-vieira-do-minho> |
