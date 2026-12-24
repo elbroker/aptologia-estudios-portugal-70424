@@ -1,4 +1,4 @@
-# Estudios de vivienda: Portugal (3626 estudios abiertos de Aptología)
+# Estudios de vivienda: Portugal (3627 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-portugal-70424/
 
@@ -2499,6 +2499,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Mafra (Portugal) vs Prince George (Canadá): Mafra (Portugal) es 2,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-mafra-pt-vs-prince-george-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-mafra-pt-vs-prince-george-ca> |
 | [Venta en Mafra (Portugal) vs Reims (Francia): Mafra (Portugal) es 3,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-mafra-pt-vs-reims-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-mafra-pt-vs-reims-fr> |
 | [Venta en Mafra (Portugal) vs Richmond (Canadá): Mafra (Portugal) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-mafra-pt-vs-richmond-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-mafra-pt-vs-richmond-ca> |
+| [Venta en Mafra (Portugal) vs Rouen (Francia): Mafra (Portugal) es 4,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-mafra-pt-vs-rouen-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-mafra-pt-vs-rouen-fr> |
 | [Venta en Mafra (Portugal) vs San Pedro Garza García (México): San Pedro Garza García (México) es 1,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-mafra-pt-vs-san-pedro-garza-garcia-mx.html) | <https://www.aptologia.com/estudios/comparar-venta-mafra-pt-vs-san-pedro-garza-garcia-mx> |
 | [Venta en Mafra (Portugal) vs Santa Fe (Argentina): Mafra (Portugal) es 8,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-mafra-pt-vs-santa-fe-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-mafra-pt-vs-santa-fe-ar> |
 | [Venta en Mafra (Portugal) vs Santiago (Chile): Mafra (Portugal) es 3,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-mafra-pt-vs-santiago-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-mafra-pt-vs-santiago-cl> |
