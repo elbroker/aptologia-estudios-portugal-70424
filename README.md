@@ -1,4 +1,4 @@
-# Estudios de vivienda: Portugal (3625 estudios abiertos de Aptología)
+# Estudios de vivienda: Portugal (3626 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-portugal-70424/
 
@@ -3364,6 +3364,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Sesimbra (Portugal) vs Vila Real de Santo António (Portugal): Vila Real de Santo António (Portugal) es 1,0 veces más cara en dólares (diciembre de 2026](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-sesimbra-vs-vila-real-de-santo-antonio.html) | <https://www.aptologia.com/estudios/comparar-venta-sesimbra-vs-vila-real-de-santo-antonio> |
 | [Venta en Sesimbra (Portugal) vs Vila do Conde (Portugal): Sesimbra (Portugal) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-sesimbra-vs-vila-do-conde.html) | <https://www.aptologia.com/estudios/comparar-venta-sesimbra-vs-vila-do-conde> |
 | [Venta en Sesimbra (Portugal) vs Villa Carlos Paz (Argentina): Sesimbra (Portugal) es 3,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-sesimbra-pt-vs-villa-carlos-paz-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-sesimbra-pt-vs-villa-carlos-paz-ar> |
+| [Venta en Setúbal (Portugal) vs Sevilla (España): Setúbal (Portugal) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-setubal-pt-vs-sevilla-es.html) | <https://www.aptologia.com/estudios/comparar-venta-setubal-pt-vs-sevilla-es> |
 | [Venta en Setúbal (Portugal) vs Silves (Portugal): Setúbal (Portugal) es 1,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-setubal-vs-silves.html) | <https://www.aptologia.com/estudios/comparar-venta-setubal-vs-silves> |
 | [Venta en Setúbal (Portugal) vs Sintra (Portugal): Setúbal (Portugal) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-setubal-vs-sintra.html) | <https://www.aptologia.com/estudios/comparar-venta-setubal-vs-sintra> |
 | [Venta en Setúbal (Portugal) vs Temuco (Chile): Setúbal (Portugal) es 2,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-setubal-pt-vs-temuco-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-setubal-pt-vs-temuco-cl> |
