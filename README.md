@@ -1,4 +1,4 @@
-# Estudios de vivienda: Portugal (1770 estudios abiertos de Aptología)
+# Estudios de vivienda: Portugal (1771 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-portugal-70424/
 
@@ -1120,6 +1120,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Leiria (Portugal) vs Seia (Portugal): Leiria (Portugal) es 2,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-leiria-vs-seia.html) | <https://www.aptologia.com/estudios/comparar-venta-leiria-vs-seia> |
 | [Venta en Leiria (Portugal) vs Sesimbra (Portugal): Sesimbra (Portugal) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-leiria-vs-sesimbra.html) | <https://www.aptologia.com/estudios/comparar-venta-leiria-vs-sesimbra> |
 | [Venta en Leiria (Portugal) vs Surrey (Canadá): Surrey (Canadá) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-leiria-pt-vs-surrey-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-leiria-pt-vs-surrey-ca> |
+| [Venta en Leiria (Portugal) vs Taubaté (Brasil): Leiria (Portugal) es 3,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-leiria-pt-vs-taubate-br.html) | <https://www.aptologia.com/estudios/comparar-venta-leiria-pt-vs-taubate-br> |
 | [Venta en Leiria (Portugal) vs Torres Novas (Portugal): Leiria (Portugal) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-leiria-vs-torres-novas.html) | <https://www.aptologia.com/estudios/comparar-venta-leiria-vs-torres-novas> |
 | [Venta en Leiria (Portugal) vs Torres Vedras (Portugal): Torres Vedras (Portugal) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-leiria-vs-torres-vedras.html) | <https://www.aptologia.com/estudios/comparar-venta-leiria-vs-torres-vedras> |
 | [Venta en Leiria (Portugal) vs Tres de Febrero (Argentina): Leiria (Portugal) es 5,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-leiria-pt-vs-tres-de-febrero-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-leiria-pt-vs-tres-de-febrero-ar> |
