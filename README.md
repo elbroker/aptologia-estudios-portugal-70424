@@ -1,4 +1,4 @@
-# Estudios de vivienda: Portugal (1769 estudios abiertos de Aptología)
+# Estudios de vivienda: Portugal (1770 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-portugal-70424/
 
@@ -373,6 +373,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Azambuja (Portugal) vs Escobar (Argentina): Azambuja (Portugal) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-azambuja-pt-vs-escobar-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-azambuja-pt-vs-escobar-ar> |
 | [Venta en Azambuja (Portugal) vs Fafe (Portugal): Azambuja (Portugal) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-azambuja-vs-fafe.html) | <https://www.aptologia.com/estudios/comparar-venta-azambuja-vs-fafe> |
 | [Venta en Azambuja (Portugal) vs Faro (Portugal): Faro (Portugal) es 2,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-azambuja-vs-faro.html) | <https://www.aptologia.com/estudios/comparar-venta-azambuja-vs-faro> |
+| [Venta en Azambuja (Portugal) vs Gijón (España): Azambuja (Portugal) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-azambuja-pt-vs-gijon-es.html) | <https://www.aptologia.com/estudios/comparar-venta-azambuja-pt-vs-gijon-es> |
 | [Venta en Azambuja (Portugal) vs Gondomar (Portugal): Gondomar (Portugal) es 1,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-azambuja-vs-gondomar.html) | <https://www.aptologia.com/estudios/comparar-venta-azambuja-vs-gondomar> |
 | [Venta en Azambuja (Portugal) vs Grenoble (Francia): Azambuja (Portugal) es 2,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-azambuja-pt-vs-grenoble-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-azambuja-pt-vs-grenoble-fr> |
 | [Venta en Azambuja (Portugal) vs La Matanza (Argentina): Azambuja (Portugal) es 4,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-azambuja-pt-vs-la-matanza-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-azambuja-pt-vs-la-matanza-ar> |
