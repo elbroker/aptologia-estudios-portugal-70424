@@ -1,4 +1,4 @@
-# Estudios de vivienda: Portugal (1771 estudios abiertos de Aptología)
+# Estudios de vivienda: Portugal (1772 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-portugal-70424/
 
@@ -698,6 +698,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Castro Marim (Portugal) vs Marseille (Francia): Castro Marim (Portugal) es 2,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-castro-marim-pt-vs-marseille-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-castro-marim-pt-vs-marseille-fr> |
 | [Venta en Castro Marim (Portugal) vs Monterrey (México): Castro Marim (Portugal) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-castro-marim-pt-vs-monterrey-mx.html) | <https://www.aptologia.com/estudios/comparar-venta-castro-marim-pt-vs-monterrey-mx> |
 | [Venta en Castro Marim (Portugal) vs Málaga (España): Castro Marim (Portugal) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-castro-marim-pt-vs-malaga-es.html) | <https://www.aptologia.com/estudios/comparar-venta-castro-marim-pt-vs-malaga-es> |
+| [Venta en Castro Marim (Portugal) vs Nova Lima (Brasil): Castro Marim (Portugal) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-castro-marim-pt-vs-nova-lima-br.html) | <https://www.aptologia.com/estudios/comparar-venta-castro-marim-pt-vs-nova-lima-br> |
 | [Venta en Castro Marim (Portugal) vs Papudo (Chile): Castro Marim (Portugal) es 2,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-castro-marim-pt-vs-papudo-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-castro-marim-pt-vs-papudo-cl> |
 | [Venta en Castro Marim (Portugal) vs Passo Fundo (Brasil): Castro Marim (Portugal) es 6,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-castro-marim-pt-vs-passo-fundo-br.html) | <https://www.aptologia.com/estudios/comparar-venta-castro-marim-pt-vs-passo-fundo-br> |
 | [Venta en Castro Marim (Portugal) vs Pinamar (Argentina): Castro Marim (Portugal) es 3,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-castro-marim-pt-vs-pinamar-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-castro-marim-pt-vs-pinamar-ar> |
