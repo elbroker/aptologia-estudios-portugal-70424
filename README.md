@@ -1,4 +1,4 @@
-# Estudios de vivienda: Portugal (4225 estudios abiertos de Aptología)
+# Estudios de vivienda: Portugal (4226 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-portugal-70424/
 
@@ -2548,6 +2548,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Lagos (Portugal) vs Villa Allende (Argentina): Lagos (Portugal) es 4,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-lagos-pt-vs-villa-allende-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-lagos-pt-vs-villa-allende-ar> |
 | [Venta en Lagos (Portugal) vs Villa Gesell (Argentina): Lagos (Portugal) es 11,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-lagos-pt-vs-villa-gesell-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-lagos-pt-vs-villa-gesell-ar> |
 | [Venta en Lagos (Portugal) vs Viña del Mar (Chile): Lagos (Portugal) es 3,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-lagos-pt-vs-vina-del-mar-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-lagos-pt-vs-vina-del-mar-cl> |
+| [Venta en Leiria (Portugal) vs Lleida (España): Leiria (Portugal) es 1,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-leiria-pt-vs-lleida-es.html) | <https://www.aptologia.com/estudios/comparar-venta-leiria-pt-vs-lleida-es> |
 | [Venta en Leiria (Portugal) vs Logroño (España): Leiria (Portugal) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-leiria-pt-vs-logrono-es.html) | <https://www.aptologia.com/estudios/comparar-venta-leiria-pt-vs-logrono-es> |
 | [Venta en Leiria (Portugal) vs Lousada (Portugal): Leiria (Portugal) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-leiria-vs-lousada.html) | <https://www.aptologia.com/estudios/comparar-venta-leiria-vs-lousada> |
 | [Venta en Leiria (Portugal) vs Lousã (Portugal): Leiria (Portugal) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-leiria-vs-lousa.html) | <https://www.aptologia.com/estudios/comparar-venta-leiria-vs-lousa> |
