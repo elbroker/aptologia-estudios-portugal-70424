@@ -1,4 +1,4 @@
-# Estudios de vivienda: Portugal (5422 estudios abiertos de Aptología)
+# Estudios de vivienda: Portugal (5423 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-portugal-70424/
 
@@ -2167,6 +2167,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Coimbra (Portugal) vs São Vicente (Portugal): São Vicente (Portugal) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-coimbra-vs-sao-vicente.html) | <https://www.aptologia.com/estudios/comparar-venta-coimbra-vs-sao-vicente> |
 | [Venta en Coimbra (Portugal) vs Taguatinga (Brasil): Coimbra (Portugal) es 3,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-coimbra-pt-vs-taguatinga-br.html) | <https://www.aptologia.com/estudios/comparar-venta-coimbra-pt-vs-taguatinga-br> |
 | [Venta en Coimbra (Portugal) vs Taubaté (Brasil): Coimbra (Portugal) es 3,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-coimbra-pt-vs-taubate-br.html) | <https://www.aptologia.com/estudios/comparar-venta-coimbra-pt-vs-taubate-br> |
+| [Venta en Coimbra (Portugal) vs Tours (Francia): Coimbra (Portugal) es 1,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-coimbra-pt-vs-tours-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-coimbra-pt-vs-tours-fr> |
 | [Venta en Coimbra (Portugal) vs Tres de Febrero (Argentina): Coimbra (Portugal) es 5,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-coimbra-pt-vs-tres-de-febrero-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-coimbra-pt-vs-tres-de-febrero-ar> |
 | [Venta en Coimbra (Portugal) vs Valeria del Mar (Argentina): Coimbra (Portugal) es 2,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-coimbra-pt-vs-valeria-del-mar-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-coimbra-pt-vs-valeria-del-mar-ar> |
 | [Venta en Coimbra (Portugal) vs Valladolid (España): Coimbra (Portugal) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-coimbra-pt-vs-valladolid-es.html) | <https://www.aptologia.com/estudios/comparar-venta-coimbra-pt-vs-valladolid-es> |
