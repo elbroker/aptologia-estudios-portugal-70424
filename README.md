@@ -1,4 +1,4 @@
-# Estudios de vivienda: Portugal (5425 estudios abiertos de Aptología)
+# Estudios de vivienda: Portugal (5426 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-portugal-70424/
 
@@ -1755,6 +1755,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Caminha (Portugal) vs Santa Fe (Argentina): Caminha (Portugal) es 4,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-caminha-pt-vs-santa-fe-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-caminha-pt-vs-santa-fe-ar> |
 | [Venta en Caminha (Portugal) vs Surrey (Canadá): Surrey (Canadá) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-caminha-pt-vs-surrey-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-caminha-pt-vs-surrey-ca> |
 | [Venta en Caminha (Portugal) vs São Caetano do Sul (Brasil): Caminha (Portugal) es 2,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-caminha-pt-vs-sao-caetano-do-sul-br.html) | <https://www.aptologia.com/estudios/comparar-venta-caminha-pt-vs-sao-caetano-do-sul-br> |
+| [Venta en Caminha (Portugal) vs São Leopoldo (Brasil): Caminha (Portugal) es 4,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-caminha-pt-vs-sao-leopoldo-br.html) | <https://www.aptologia.com/estudios/comparar-venta-caminha-pt-vs-sao-leopoldo-br> |
 | [Venta en Caminha (Portugal) vs Taubaté (Brasil): Caminha (Portugal) es 2,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-caminha-pt-vs-taubate-br.html) | <https://www.aptologia.com/estudios/comparar-venta-caminha-pt-vs-taubate-br> |
 | [Venta en Caminha (Portugal) vs Tlajomulco de Zúñiga (México): Caminha (Portugal) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-caminha-pt-vs-tlajomulco-de-zuniga-mx.html) | <https://www.aptologia.com/estudios/comparar-venta-caminha-pt-vs-tlajomulco-de-zuniga-mx> |
 | [Venta en Caminha (Portugal) vs Tondela (Portugal): Caminha (Portugal) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-portugal-70424/comparar-venta-caminha-vs-tondela.html) | <https://www.aptologia.com/estudios/comparar-venta-caminha-vs-tondela> |
